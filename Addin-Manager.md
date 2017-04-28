@@ -2,7 +2,7 @@ Addin Manager is here to make sure that you are not seeing apps that you don't w
 
 To enable an External Command to be recognized by Addin Manager, just make sure it has these Class Attributes: 
 `[Name(nameof(Properties.Resources.DeleteBackups_Name), typeof(Properties.Resources))]
-    [Description(nameof(Properties.Resources.DeleteBackups_Description), typeof(Properties.Resources))]
-    [Image(nameof(Properties.Resources.deleteBackups32), typeof(Properties.Resources))]
-    [PanelName(nameof(Properties.Resources.Ribbon_TabNameManagement), typeof(Properties.Resources))]
-    [ButtonText(nameof(Properties.Resources.DeleteBackups_ButtonText), typeof(Properties.Resources))]`
+ [Description(nameof(Properties.Resources.DeleteBackups_Description), typeof(Properties.Resources))]
+ [Image(nameof(Properties.Resources.deleteBackups32), typeof(Properties.Resources))]
+ [PanelName(nameof(Properties.Resources.Ribbon_TabNameManagement), typeof(Properties.Resources))]
+ [ButtonText(nameof(Properties.Resources.DeleteBackups_ButtonText), typeof(Properties.Resources))]`
