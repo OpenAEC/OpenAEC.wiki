@@ -2,7 +2,7 @@ Addin Manager is here to make sure that you are not seeing apps that you don't w
 
 To enable an External Command to be recognized by Addin Manager, just make sure it has these Class Attributes: 
 
-#Class Attributes
+# Class Attributes
 ```
 [Name(nameof(Properties.Resources.DeleteBackups_Name), typeof(Properties.Resources))]
 [Description(nameof(Properties.Resources.DeleteBackups_Description), typeof(Properties.Resources))]
@@ -22,7 +22,7 @@ public class DeleteBackups : IExternalCommand
 
 If any of these Attributes is missing it will cause the AddinManager to skip your External Command from being shown in the Addin Manager UI, hence it will not be displayed on the Ribbon. In some cases that's a desirable thing to do. For example the AddinManager itself is always being added to the Ribbon, so it's `ExternalCommand` class doesn't have the Attributes.
 
-#Settings File
+# Settings File
 
 Addin Manager writes/reads the `OpenAEC_AddinManager.txt` settings file. That same file is used by the `ExternalApplication` and its `OnStartup` method to determine which plug-ins are being added to the Ribbon. Here's what the Settings file looks like: 
 
